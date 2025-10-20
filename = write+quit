@@ -1,0 +1,31 @@
+Add nre project
+
+# Conflicts:
+#	pom.xml
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# interactive rebase in progress; onto ec99344
+# Last command done (1 command done):
+#    pick 7194474 Add nre project
+# No commands remaining.
+# You are currently rebasing branch 'main' on 'ec99344'.
+#
+# Changes to be committed:
+#	new file:   .gitattributes
+#	new file:   .gitignore
+#	new file:   .mvn/wrapper/maven-wrapper.properties
+#	new file:   mvnw
+#	new file:   mvnw.cmd
+#	modified:   pom.xml
+#	new file:   src/main/java/com/nt/ServletInitializer.java
+#	new file:   src/main/java/com/nt/SpringBootApp01BankingTransactionApplication.java
+#	new file:   src/main/java/com/nt/controller/BankingOperationController.java
+#	new file:   src/main/java/com/nt/entity/BalanceEntity.java
+#	new file:   src/main/java/com/nt/repository/BalanceRepository.java
+#	new file:   src/main/java/com/nt/service/BalanceService.java
+#	new file:   src/main/java/com/nt/service/BalanceServiceImpl.java
+#	new file:   src/main/resources/application.properties
+#	new file:   src/test/java/com/nt/SpringBootApp01BankingTransactionApplicationTests.java
+#
